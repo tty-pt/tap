@@ -2,13 +2,13 @@ class Libstele < Formula
   desc "libstele binary package"
   homepage "https://github.com/tty-pt/libstele"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/libstele/releases/download/v1.7.1/libstele-1.7.1-brew-arm64.tar.gz"
-    sha256 "073e786a1328c47f364406c0e7c0ea4993cb8cd690532a3c110231c41f18514f"
+    url "https://github.com/tty-pt/libstele/releases/download/v1.8.0/libstele-1.8.0-brew-arm64.tar.gz"
+    sha256 "76a078d9566a12619603ed745eaaa30b6103abd8b77dbb6c6f028b8669f5647c"
   else
-    url "https://github.com/tty-pt/libstele/releases/download/v1.7.1/libstele-1.7.1-brew-x86_64.tar.gz"
-    sha256 "681d6a1a76c81f67c54936833472cd49faff2cd2996e6ee3dc77b4ad09098ef7"
+    url "https://github.com/tty-pt/libstele/releases/download/v1.8.0/libstele-1.8.0-brew-x86_64.tar.gz"
+    sha256 "eb7f3aa61e915b3aa2fece3d44aca2029c9bd0f3b22341d7bce68e13844dfc40"
   end
-  version "1.7.1"
+  version "1.8.0"
 
   def install
     prefix.install Dir["*"]
