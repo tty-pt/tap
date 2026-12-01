@@ -2,13 +2,13 @@ class Libislet < Formula
   desc "libislet binary package"
   homepage "https://github.com/tty-pt/libislet"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/libislet/releases/download/v1.6.2/libislet-1.6.2-brew-arm64.tar.gz"
-    sha256 "05096d7f4dbe14d7853c38694e99ca59391b3698c5ebce3db82abe435890b661"
+    url "https://github.com/tty-pt/libislet/releases/download/v1.7.0/libislet-1.7.0-brew-arm64.tar.gz"
+    sha256 "ae67ce72fa8e5cc7f179a4f4b0308c4fb826fc40725173e06242da60c9b4867c"
   else
-    url "https://github.com/tty-pt/libislet/releases/download/v1.6.2/libislet-1.6.2-brew-x86_64.tar.gz"
-    sha256 "d1a3c209335aece800b23318de9d674f98a70eaf2f1414219da5ee96aa4b8f57"
+    url "https://github.com/tty-pt/libislet/releases/download/v1.7.0/libislet-1.7.0-brew-x86_64.tar.gz"
+    sha256 "d273267fa673847611db723d5d23c760b6ef020c56f4de84454f097b2da7eb13"
   end
-  version "1.6.2"
+  version "1.7.0"
   depends_on "libstele"
   depends_on "libcorm"
   depends_on "xxhash"
