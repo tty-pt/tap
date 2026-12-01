@@ -2,13 +2,13 @@ class Libcorm < Formula
   desc "libcorm binary package"
   homepage "https://github.com/tty-pt/libcorm"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/libcorm/releases/download/v2.4.2/libcorm-2.4.2-brew-arm64.tar.gz"
-    sha256 "cb696987b33ad3265309fc4d1ef4ea1344ca68c5acce1bc4fb933bd8377975b2"
+    url "https://github.com/tty-pt/libcorm/releases/download/v2.5.0/libcorm-2.5.0-brew-arm64.tar.gz"
+    sha256 "383a6c550eb67fa83fafa5f31ad3b071c8099ff6428fb521b7235898e4aad085"
   else
-    url "https://github.com/tty-pt/libcorm/releases/download/v2.4.2/libcorm-2.4.2-brew-x86_64.tar.gz"
-    sha256 "7b7ea289074da8057b0cca299d256166d25de61e8d2628383239814a8df958bb"
+    url "https://github.com/tty-pt/libcorm/releases/download/v2.5.0/libcorm-2.5.0-brew-x86_64.tar.gz"
+    sha256 "7a18c533cc0e12e59f43bcc9fa2362701d6231fea5d201c31955b837f4501959"
   end
-  version "2.4.2"
+  version "2.5.0"
   depends_on "libstele"
   depends_on "xxhash"
 
