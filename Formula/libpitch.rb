@@ -2,13 +2,14 @@ class Libpitch < Formula
   desc "libpitch binary package"
   homepage "https://github.com/tty-pt/libpitch"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/libpitch/releases/download/v1.0.1/libpitch-1.0.1-brew-arm64.tar.gz"
-    sha256 "09c27921aafa30430c7585fc4c6acc882163950c9d842f0e93de03c104055711"
+    url "https://github.com/tty-pt/libpitch/releases/download/v1.0.2/libpitch-1.0.2-brew-arm64.tar.gz"
+    sha256 "0e8b006d199b53bb2600792526d22478b4dfa6dc9dc15772b6134f43867cb8ff"
   else
-    url "https://github.com/tty-pt/libpitch/releases/download/v1.0.1/libpitch-1.0.1-brew-x86_64.tar.gz"
-    sha256 "64f6d883db382c404bb4416a699607df7b832141bce126d50ff79b9170eaac2f"
+    url "https://github.com/tty-pt/libpitch/releases/download/v1.0.2/libpitch-1.0.2-brew-x86_64.tar.gz"
+    sha256 "3e658e76acfe5d73e63431987dafa11db4601a277f4147e5a6be5be142399264"
   end
-  version "1.0.1"
+  version "1.0.2"
+  depends_on "libstele"
 
   def install
     prefix.install Dir["*"]
