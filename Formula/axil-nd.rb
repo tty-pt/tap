@@ -2,13 +2,13 @@ class AxilNd < Formula
   desc "axil-nd binary package"
   homepage "https://github.com/tty-pt/axil-nd"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/axil-nd/releases/download/v1.4.3/axil-nd-1.4.3-brew-arm64.tar.gz"
-    sha256 "1c92f4d3335ac1a462a569612ef8fae723c8ef63cd7e6fa7bd040125946759cb"
+    url "https://github.com/tty-pt/axil-nd/releases/download/v1.4.4/axil-nd-1.4.4-brew-arm64.tar.gz"
+    sha256 "e39b87b36e7fd8b23daeaf8d2336a2a899f0e4c4673a1595bd767087b041c7de"
   else
-    url "https://github.com/tty-pt/axil-nd/releases/download/v1.4.3/axil-nd-1.4.3-brew-x86_64.tar.gz"
-    sha256 "c8f568e4867788ec336f9897f75f15bb0f159c27f5494f78e5230756c49c3634"
+    url "https://github.com/tty-pt/axil-nd/releases/download/v1.4.4/axil-nd-1.4.4-brew-x86_64.tar.gz"
+    sha256 "04d08a7b3798e9e1bff5c38b9426543a0952d666ee43afeb549ba23307802f9d"
   end
-  version "1.4.3"
+  version "1.4.4"
   depends_on "axil"
   depends_on "libcorm"
   depends_on "libxylem"
