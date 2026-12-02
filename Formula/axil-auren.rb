@@ -2,13 +2,13 @@ class AxilAuren < Formula
   desc "axil-auren binary package"
   homepage "https://github.com/tty-pt/axil-auren"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/axil-auren/releases/download/v1.6.4/axil-auren-1.6.4-brew-arm64.tar.gz"
-    sha256 "d467ad0e5bbdffd11fe772bee7bbed025b193e4dd788a994bf95ed62b57d5a1f"
+    url "https://github.com/tty-pt/axil-auren/releases/download/v1.6.6/axil-auren-1.6.6-brew-arm64.tar.gz"
+    sha256 "7615be86fe0525278e7ba03017a7302018aa08b2fc0b716a0059146e4109c8b5"
   else
-    url "https://github.com/tty-pt/axil-auren/releases/download/v1.6.4/axil-auren-1.6.4-brew-x86_64.tar.gz"
-    sha256 "616cf12c732f3164d4b5da9ab724bb348f361b0bc2944ae2cf337e57ce1b0473"
+    url "https://github.com/tty-pt/axil-auren/releases/download/v1.6.6/axil-auren-1.6.6-brew-x86_64.tar.gz"
+    sha256 "99137c499e0232445f3526af9b1cc17c9020a277ec35bd32d84d661fcd2dc4c9"
   end
-  version "1.6.4"
+  version "1.6.6"
   depends_on "axil"
   depends_on "libxylem"
   depends_on "libstele"
