@@ -2,13 +2,14 @@ class NdAttr < Formula
   desc "nd-attr binary package"
   homepage "https://github.com/tty-pt/nd-attr"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/nd-attr/releases/download/v1.0.1/nd-attr-1.0.1-brew-arm64.tar.gz"
-    sha256 "9acc19f47f1cbf9782e376b286ee05fe31369ebbedf116ce6a0c446af1a0abbd"
+    url "https://github.com/tty-pt/nd-attr/releases/download/v1.0.3/nd-attr-1.0.3-brew-arm64.tar.gz"
+    sha256 "d91f9b56bb5bd5d84732fe005255852d3ce7f3a0aeb593a4741481a710fe1bdd"
   else
-    url "https://github.com/tty-pt/nd-attr/releases/download/v1.0.1/nd-attr-1.0.1-brew-x86_64.tar.gz"
-    sha256 "9f2f77c2669ace0bd84751e36264b7517610955ba89577e3bc9d227d4e3618f6"
+    url "https://github.com/tty-pt/nd-attr/releases/download/v1.0.3/nd-attr-1.0.3-brew-x86_64.tar.gz"
+    sha256 "ebe2529cca66019108eeeb9d2320b4fd8de10d77a5f94a7f0bdbb49d5f25471e"
   end
-  version "1.0.1"
+  version "1.0.3"
+  depends_on "libstele"
   depends_on "axil-nd"
   depends_on "libxylem"
   depends_on "nd-level"
