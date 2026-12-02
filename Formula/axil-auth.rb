@@ -2,13 +2,13 @@ class AxilAuth < Formula
   desc "axil-auth binary package"
   homepage "https://github.com/tty-pt/axil-auth"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/axil-auth/releases/download/v1.3.8/axil-auth-1.3.8-brew-arm64.tar.gz"
-    sha256 "b152b3b1a1f658c3db02e8088a17ce64cc14f7569a0d18e848bcff6f198d50b4"
+    url "https://github.com/tty-pt/axil-auth/releases/download/v1.4.0/axil-auth-1.4.0-brew-arm64.tar.gz"
+    sha256 "9e3fd6e303f71d999b3b7bb339bda440812c5b26dca4a81d18219c83b5859bfe"
   else
-    url "https://github.com/tty-pt/axil-auth/releases/download/v1.3.8/axil-auth-1.3.8-brew-x86_64.tar.gz"
-    sha256 "b386be6ca83a2830551ec48a488da366425b7253effc3ba7ec6cbdf9890e10a8"
+    url "https://github.com/tty-pt/axil-auth/releases/download/v1.4.0/axil-auth-1.4.0-brew-x86_64.tar.gz"
+    sha256 "b301320533e0caef38972300c5694b5a63ea77691d7afc2c77074b5a6d3ee1a6"
   end
-  version "1.3.8"
+  version "1.4.0"
   depends_on "axil"
   depends_on "libcorm"
   depends_on "libxylem"
