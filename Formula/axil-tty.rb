@@ -2,13 +2,13 @@ class AxilTty < Formula
   desc "axil-tty binary package"
   homepage "https://github.com/tty-pt/axil-tty"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/axil-tty/releases/download/v1.6.7/axil-tty-1.6.7-brew-arm64.tar.gz"
-    sha256 "9eb093615fbb23f624c62c4f24d21b1b86acf4606629ee8faf781f6b7c628abc"
+    url "https://github.com/tty-pt/axil-tty/releases/download/v1.7.1/axil-tty-1.7.1-brew-arm64.tar.gz"
+    sha256 "b3ab915c5494d64febdd92259f1782f9e2f4a71f3d331f6ada942830dc079f8d"
   else
-    url "https://github.com/tty-pt/axil-tty/releases/download/v1.6.7/axil-tty-1.6.7-brew-x86_64.tar.gz"
-    sha256 "4fdc096155a5f9dc559bf98baa73370f93f3cc2677f71d217d545c4ae6b6f312"
+    url "https://github.com/tty-pt/axil-tty/releases/download/v1.7.1/axil-tty-1.7.1-brew-x86_64.tar.gz"
+    sha256 "a167660b117e21c858f12b438514d929f2f9e5071bf0897297b185986536867d"
   end
-  version "1.6.7"
+  version "1.7.1"
   depends_on "axil"
   depends_on "libcorm"
   depends_on "libxylem"
