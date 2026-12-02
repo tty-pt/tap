@@ -2,13 +2,13 @@ class Libjarvis < Formula
   desc "libjarvis binary package"
   homepage "https://github.com/tty-pt/libjarvis"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/libjarvis/releases/download/v1.1.4/libjarvis-1.1.4-brew-arm64.tar.gz"
-    sha256 "3e2004d760e1d2a3bac624f70f059fc989048914c3ebaabf4f2b7f45e12e8841"
+    url "https://github.com/tty-pt/libjarvis/releases/download/v1.1.6/libjarvis-1.1.6-brew-arm64.tar.gz"
+    sha256 "dbe3244e8c06d63310f770d82c33936d0b582a74af28b4ba3ea5c87849d86ecd"
   else
-    url "https://github.com/tty-pt/libjarvis/releases/download/v1.1.4/libjarvis-1.1.4-brew-x86_64.tar.gz"
-    sha256 "92277f4021481e94f7626b4ec696c794c81c9c9ce6ba2a33192492fdcdfbb96d"
+    url "https://github.com/tty-pt/libjarvis/releases/download/v1.1.6/libjarvis-1.1.6-brew-x86_64.tar.gz"
+    sha256 "3d7f0e773b04e48587c2a17feb35a548c9e0877b7c2a54972258cda6584b212d"
   end
-  version "1.1.4"
+  version "1.1.6"
   depends_on "libstele"
   depends_on "libcorm"
   depends_on "libxylem"
