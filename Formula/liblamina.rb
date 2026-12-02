@@ -2,13 +2,13 @@ class Liblamina < Formula
   desc "liblamina binary package"
   homepage "https://github.com/tty-pt/liblamina"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/liblamina/releases/download/v1.2.5/liblamina-1.2.5-brew-arm64.tar.gz"
-    sha256 "00e0e87b358aa45889594203cb51ae056a7fac46180a3e636ce5d67495a10ef4"
+    url "https://github.com/tty-pt/liblamina/releases/download/v1.3.0/liblamina-1.3.0-brew-arm64.tar.gz"
+    sha256 "c9f47bc7177d03182a44137a485ee68f124eaf5eadf878478ddaa57a13c56ea0"
   else
-    url "https://github.com/tty-pt/liblamina/releases/download/v1.2.5/liblamina-1.2.5-brew-x86_64.tar.gz"
-    sha256 "09bbd7117ad7980086fb53c57a59e1dbd2f55a994c0e28178522b2ad4dfc9b75"
+    url "https://github.com/tty-pt/liblamina/releases/download/v1.3.0/liblamina-1.3.0-brew-x86_64.tar.gz"
+    sha256 "d7228fab1b43e1c5eedf4ca35148fab5a0162deb8c1ff58071839354b05f318c"
   end
-  version "1.2.5"
+  version "1.3.0"
   depends_on "libstele"
   depends_on "libcorm"
   depends_on "glfw"
