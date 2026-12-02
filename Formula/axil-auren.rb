@@ -2,13 +2,13 @@ class AxilAuren < Formula
   desc "axil-auren binary package"
   homepage "https://github.com/tty-pt/axil-auren"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/axil-auren/releases/download/v1.5.3/axil-auren-1.5.3-brew-arm64.tar.gz"
-    sha256 "0c597f5e9f9ae46a002bbd384f6da4db47758b841b5d44ff46dd9bde9fa15ffc"
+    url "https://github.com/tty-pt/axil-auren/releases/download/v1.6.4/axil-auren-1.6.4-brew-arm64.tar.gz"
+    sha256 "d467ad0e5bbdffd11fe772bee7bbed025b193e4dd788a994bf95ed62b57d5a1f"
   else
-    url "https://github.com/tty-pt/axil-auren/releases/download/v1.5.3/axil-auren-1.5.3-brew-x86_64.tar.gz"
-    sha256 "b262d4b5da5c78ec33629675c0df4fc11ad91a7af480faa21312dab9cd807f48"
+    url "https://github.com/tty-pt/axil-auren/releases/download/v1.6.4/axil-auren-1.6.4-brew-x86_64.tar.gz"
+    sha256 "616cf12c732f3164d4b5da9ab724bb348f361b0bc2944ae2cf337e57ce1b0473"
   end
-  version "1.5.3"
+  version "1.6.4"
   depends_on "axil"
   depends_on "libxylem"
   depends_on "libstele"
@@ -16,7 +16,6 @@ class AxilAuren < Formula
   depends_on "libsepal"
   depends_on "cmake"
   depends_on "libomp"
-  depends_on "json-c"
 
   def install
     prefix.install Dir["*"]
