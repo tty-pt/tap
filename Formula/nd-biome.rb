@@ -2,13 +2,14 @@ class NdBiome < Formula
   desc "nd-biome binary package"
   homepage "https://github.com/tty-pt/nd-biome"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/nd-biome/releases/download/v1.0.1/nd-biome-1.0.1-brew-arm64.tar.gz"
-    sha256 "d3639e49f80b10932081ec2bcef9e14c01f510bc17fc39c5adc7efd85dde9b23"
+    url "https://github.com/tty-pt/nd-biome/releases/download/v1.0.5/nd-biome-1.0.5-brew-arm64.tar.gz"
+    sha256 "67ba70253cf05164b81eac5a6e77fa0667665a1c7935557f96fd056839f29f57"
   else
-    url "https://github.com/tty-pt/nd-biome/releases/download/v1.0.1/nd-biome-1.0.1-brew-x86_64.tar.gz"
-    sha256 "af96fc07f19b1490d5dcfe7f0d957fc2752db89b00469405fdf7a65ee3b47890"
+    url "https://github.com/tty-pt/nd-biome/releases/download/v1.0.5/nd-biome-1.0.5-brew-x86_64.tar.gz"
+    sha256 "2f64a9539d8da8006695075cf000ce5b745002d8e8da3fcf8ea316d42ea8e5e8"
   end
-  version "1.0.1"
+  version "1.0.5"
+  depends_on "libstele"
   depends_on "axil-nd"
   depends_on "libxylem"
 
