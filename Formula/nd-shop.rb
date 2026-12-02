@@ -2,13 +2,14 @@ class NdShop < Formula
   desc "nd-shop binary package"
   homepage "https://github.com/tty-pt/nd-shop"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/nd-shop/releases/download/v1.0.1/nd-shop-1.0.1-brew-arm64.tar.gz"
-    sha256 "dc0d97d16196837e41acefcc41529e494e620abf9b24a55d8aee59e28f4d9050"
+    url "https://github.com/tty-pt/nd-shop/releases/download/v1.0.3/nd-shop-1.0.3-brew-arm64.tar.gz"
+    sha256 "35d0d5a9b73748d8396bf4c01b77f304ebbb6e0486c2c39737e5ac69e19121ec"
   else
-    url "https://github.com/tty-pt/nd-shop/releases/download/v1.0.1/nd-shop-1.0.1-brew-x86_64.tar.gz"
-    sha256 "7efa8b9313e76c61cbb5b0ba323a2d5f8dee4fce24560cce61dc14ef99bd39e3"
+    url "https://github.com/tty-pt/nd-shop/releases/download/v1.0.3/nd-shop-1.0.3-brew-x86_64.tar.gz"
+    sha256 "c81a84dd03de3f6430c9368110368cfc1f342183edd1d87589ad59b466a0b61e"
   end
-  version "1.0.1"
+  version "1.0.3"
+  depends_on "libstele"
   depends_on "axil-nd"
   depends_on "libxylem"
   depends_on "nd-core"
