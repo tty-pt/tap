@@ -2,13 +2,13 @@ class Axil < Formula
   desc "axil binary package"
   homepage "https://github.com/tty-pt/axil"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/axil/releases/download/v1.9.0/axil-1.9.0-brew-arm64.tar.gz"
-    sha256 "c152ca36b819dac6070b524074ede234d83e0466c3243f6a35f2a101f9768f09"
+    url "https://github.com/tty-pt/axil/releases/download/v1.9.1/axil-1.9.1-brew-arm64.tar.gz"
+    sha256 "d24f18b95b4c43d25bfa529bf5eff2892f3f9906c848ed3c6bbdfd909fa9fd7e"
   else
-    url "https://github.com/tty-pt/axil/releases/download/v1.9.0/axil-1.9.0-brew-x86_64.tar.gz"
-    sha256 "eaceb3751a83e2100276a664358eedf229792608b8354b4ecefe52d696289ee1"
+    url "https://github.com/tty-pt/axil/releases/download/v1.9.1/axil-1.9.1-brew-x86_64.tar.gz"
+    sha256 "2c62820796d93b1887e0420edbda4eb04f174acf0b13458295db06ffecf71e86"
   end
-  version "1.9.0"
+  version "1.9.1"
   depends_on "libstele"
   depends_on "libcorm"
   depends_on "libxylem"
