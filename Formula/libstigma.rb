@@ -2,13 +2,13 @@ class Libstigma < Formula
   desc "libstigma binary package"
   homepage "https://github.com/tty-pt/libstigma"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/libstigma/releases/download/v0.2.3/libstigma-0.2.3-brew-arm64.tar.gz"
-    sha256 "c6b3508c683a0e420144bcf82eeefc5b9b0b6927d4b6c526c8d0c10403823eaf"
+    url "https://github.com/tty-pt/libstigma/releases/download/v0.3.0/libstigma-0.3.0-brew-arm64.tar.gz"
+    sha256 "cc6a2a999cf62a7130ebe752da56c447dd354de988657f4c7f4174c2c69b9827"
   else
-    url "https://github.com/tty-pt/libstigma/releases/download/v0.2.3/libstigma-0.2.3-brew-x86_64.tar.gz"
-    sha256 "61798c6947d3878971ef9edaceae1a9cc1ee0394788584846ff538971571e15b"
+    url "https://github.com/tty-pt/libstigma/releases/download/v0.3.0/libstigma-0.3.0-brew-x86_64.tar.gz"
+    sha256 "02d61c522c582462de469eb876081141c6efeb327442a3539af0b709ee4ac014"
   end
-  version "0.2.3"
+  version "0.3.0"
   depends_on "libstele"
   depends_on "cmake"
 
