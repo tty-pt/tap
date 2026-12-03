@@ -2,13 +2,13 @@ class LibhyleBud < Formula
   desc "libhyle-bud binary package"
   homepage "https://github.com/tty-pt/libhyle-bud"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/libhyle-bud/releases/download/v1.2.2/libhyle-bud-1.2.2-brew-arm64.tar.gz"
-    sha256 "b6cd1b69a81530faa8a867eaa594b69a5f3d7fb0e27f6b4c9980b9bc9357f127"
+    url "https://github.com/tty-pt/libhyle-bud/releases/download/v1.2.3/libhyle-bud-1.2.3-brew-arm64.tar.gz"
+    sha256 "15ca61b50dfcfd6978cbb22f062707ded6ae03341e4ea1ad044438609cde67c2"
   else
-    url "https://github.com/tty-pt/libhyle-bud/releases/download/v1.2.2/libhyle-bud-1.2.2-brew-x86_64.tar.gz"
-    sha256 "9d171768acef5795fadde0b3e34b53be6c12dfaae55e06ef140a3d53a691b26b"
+    url "https://github.com/tty-pt/libhyle-bud/releases/download/v1.2.3/libhyle-bud-1.2.3-brew-x86_64.tar.gz"
+    sha256 "8503dc7fcc578fdfdfde18ea3a2b9a959b857f86928291434c9553e7a7204046"
   end
-  version "1.2.2"
+  version "1.2.3"
   depends_on "libstele"
   depends_on "libcorm"
   depends_on "libhyle"
