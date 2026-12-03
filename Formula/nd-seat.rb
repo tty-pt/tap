@@ -2,13 +2,13 @@ class NdSeat < Formula
   desc "nd-seat binary package"
   homepage "https://github.com/tty-pt/nd-seat"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/nd-seat/releases/download/v1.0.4/nd-seat-1.0.4-brew-arm64.tar.gz"
-    sha256 "60cc455bcda999f8b19b170e3f0013d00ac87c3db0fcaa4a4beaf7d758982b19"
+    url "https://github.com/tty-pt/nd-seat/releases/download/v1.0.5/nd-seat-1.0.5-brew-arm64.tar.gz"
+    sha256 "078cc26bec2d675c022a409f1468db7de899bbc2038be65cc03d54d685177f47"
   else
-    url "https://github.com/tty-pt/nd-seat/releases/download/v1.0.4/nd-seat-1.0.4-brew-x86_64.tar.gz"
-    sha256 "8a798aeac219132f8b8897386d4367fc959cbacfe70b01f7910522648b226150"
+    url "https://github.com/tty-pt/nd-seat/releases/download/v1.0.5/nd-seat-1.0.5-brew-x86_64.tar.gz"
+    sha256 "1ef62cca359463ff7fea54ea0b451c18c6124fc24ff5b9f3c41bf5abf40f9ed9"
   end
-  version "1.0.4"
+  version "1.0.5"
   depends_on "libstele"
   depends_on "axil-nd"
   depends_on "libxylem"
