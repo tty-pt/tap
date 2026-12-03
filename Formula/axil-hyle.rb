@@ -2,13 +2,13 @@ class AxilHyle < Formula
   desc "axil-hyle binary package"
   homepage "https://github.com/tty-pt/axil-hyle"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/axil-hyle/releases/download/v1.1.5/axil-hyle-1.1.5-brew-arm64.tar.gz"
-    sha256 "aae63e2c26b59965800468c48198e9d4592a051fe2ae3bbd9c78b1694c5c55b1"
+    url "https://github.com/tty-pt/axil-hyle/releases/download/v1.2.0/axil-hyle-1.2.0-brew-arm64.tar.gz"
+    sha256 "cd710cd0d476fcd72f9914eb27ae69f10e3168d4819af49bdfee5b29bace4b21"
   else
-    url "https://github.com/tty-pt/axil-hyle/releases/download/v1.1.5/axil-hyle-1.1.5-brew-x86_64.tar.gz"
-    sha256 "a5dfb27850fef4c0a26c2d75aa944f2b4a2b89f2e815ffa878cc033edc710e83"
+    url "https://github.com/tty-pt/axil-hyle/releases/download/v1.2.0/axil-hyle-1.2.0-brew-x86_64.tar.gz"
+    sha256 "22f2e6ca62a61e343cb58ecde5df5ce799c79303eca8dcacb27baaf1c08e4ac6"
   end
-  version "1.1.5"
+  version "1.2.0"
   depends_on "axil"
   depends_on "libstele"
   depends_on "libcorm"
