@@ -2,13 +2,13 @@ class NdClass < Formula
   desc "nd-class binary package"
   homepage "https://github.com/tty-pt/nd-class"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/nd-class/releases/download/v1.0.4/nd-class-1.0.4-brew-arm64.tar.gz"
-    sha256 "8621ee4de69334a77cf5c7372654fbf6a2953c281ec7035e157a233e5d697f86"
+    url "https://github.com/tty-pt/nd-class/releases/download/v1.0.5/nd-class-1.0.5-brew-arm64.tar.gz"
+    sha256 "336530dc6366889ee6e5b41eb4257d042da0c77931b2184f37447ed6c5201545"
   else
-    url "https://github.com/tty-pt/nd-class/releases/download/v1.0.4/nd-class-1.0.4-brew-x86_64.tar.gz"
-    sha256 "c06709271f79334cbf4aa4ca14ef6769ae0b7fcc65468d9343333388b332d125"
+    url "https://github.com/tty-pt/nd-class/releases/download/v1.0.5/nd-class-1.0.5-brew-x86_64.tar.gz"
+    sha256 "64e67faaec877098343be34a464c84c751126ca42e9d568f1e29a1d6b088400f"
   end
-  version "1.0.4"
+  version "1.0.5"
   depends_on "libstele"
   depends_on "axil-nd"
   depends_on "libxylem"
