@@ -2,13 +2,13 @@ class NdMob < Formula
   desc "nd-mob binary package"
   homepage "https://github.com/tty-pt/nd-mob"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/nd-mob/releases/download/v1.1.0/nd-mob-1.1.0-brew-arm64.tar.gz"
-    sha256 "96101f2e34f615d5808b9d5a04709c205de223861d5589d38fe6bc2f102638de"
+    url "https://github.com/tty-pt/nd-mob/releases/download/v1.1.1/nd-mob-1.1.1-brew-arm64.tar.gz"
+    sha256 "8350c28963e6e508590f3db57756809ad328a1baa8db73edfa997b29c6e816f8"
   else
-    url "https://github.com/tty-pt/nd-mob/releases/download/v1.1.0/nd-mob-1.1.0-brew-x86_64.tar.gz"
-    sha256 "51791b617518526bd3ae5f08cf161aef10e303bb9168c3a97cc201d1718db948"
+    url "https://github.com/tty-pt/nd-mob/releases/download/v1.1.1/nd-mob-1.1.1-brew-x86_64.tar.gz"
+    sha256 "21f6d5b3846b4aff8ec0af426de7ee6749cacb125a40074156b2edd8866e62ab"
   end
-  version "1.1.0"
+  version "1.1.1"
   depends_on "libstele"
   depends_on "axil-nd"
   depends_on "libxylem"
