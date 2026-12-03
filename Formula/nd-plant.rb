@@ -2,13 +2,13 @@ class NdPlant < Formula
   desc "nd-plant binary package"
   homepage "https://github.com/tty-pt/nd-plant"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/nd-plant/releases/download/v1.2.0/nd-plant-1.2.0-brew-arm64.tar.gz"
-    sha256 "7037c760fc55193a4c4ea76be7aeb0bd5a32105769fd420b1995ff127df9b271"
+    url "https://github.com/tty-pt/nd-plant/releases/download/v1.2.1/nd-plant-1.2.1-brew-arm64.tar.gz"
+    sha256 "bedf48d000f789c4b678ca1b53e02615bd49298b155e605a91174540540323c6"
   else
-    url "https://github.com/tty-pt/nd-plant/releases/download/v1.2.0/nd-plant-1.2.0-brew-x86_64.tar.gz"
-    sha256 "e4d71a6712945211f5b217ac2b997ce1c32d657439d72b757589d3aca6d4529f"
+    url "https://github.com/tty-pt/nd-plant/releases/download/v1.2.1/nd-plant-1.2.1-brew-x86_64.tar.gz"
+    sha256 "2e65af46924dde00fd9d7584122f896328c142bf00bbb1e3beb381e61ff52419"
   end
-  version "1.2.0"
+  version "1.2.1"
   depends_on "libstele"
   depends_on "libcorm"
   depends_on "axil-nd"
