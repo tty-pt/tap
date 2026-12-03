@@ -2,13 +2,13 @@ class NdOther < Formula
   desc "nd-other binary package"
   homepage "https://github.com/tty-pt/nd-other"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/nd-other/releases/download/v1.0.4/nd-other-1.0.4-brew-arm64.tar.gz"
-    sha256 "a11ea3a1fb44e35c27a8c7f7de83bd341898f45e9d2107eae809fbf9929ac1b1"
+    url "https://github.com/tty-pt/nd-other/releases/download/v1.0.5/nd-other-1.0.5-brew-arm64.tar.gz"
+    sha256 "554619a2b891cf4fbffbc2d910006500770fbac722d6ba6755ae0c6f6216a356"
   else
-    url "https://github.com/tty-pt/nd-other/releases/download/v1.0.4/nd-other-1.0.4-brew-x86_64.tar.gz"
-    sha256 "95555012bc569258f1bf591b2db7f7d0c0cc397432f998c8790821ff5b1e1de3"
+    url "https://github.com/tty-pt/nd-other/releases/download/v1.0.5/nd-other-1.0.5-brew-x86_64.tar.gz"
+    sha256 "f28cf962e563c053d527bb1b2310a91bb9137ce585df9e7a4cb99f3765466bce"
   end
-  version "1.0.4"
+  version "1.0.5"
   depends_on "libstele"
   depends_on "axil-nd"
   depends_on "libxylem"
