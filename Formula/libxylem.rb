@@ -2,13 +2,13 @@ class Libxylem < Formula
   desc "libxylem binary package"
   homepage "https://github.com/tty-pt/libxylem"
   if Hardware::CPU.arm?
-    url "https://github.com/tty-pt/libxylem/releases/download/v1.9.3/libxylem-1.9.3-brew-arm64.tar.gz"
-    sha256 "67d6531c799e28bc67ef2ff715cff8413ca67868ca4976bc9069847e1a8343c1"
+    url "https://github.com/tty-pt/libxylem/releases/download/v1.9.4/libxylem-1.9.4-brew-arm64.tar.gz"
+    sha256 "54caac3c350ca3b4975520c9779e0600952a3146fa0c36b88e06234bc7f9f55a"
   else
-    url "https://github.com/tty-pt/libxylem/releases/download/v1.9.3/libxylem-1.9.3-brew-x86_64.tar.gz"
-    sha256 "8701379b128aef634f7ff54857d07c8ac9198b1da48fc4c6568b32af81a86847"
+    url "https://github.com/tty-pt/libxylem/releases/download/v1.9.4/libxylem-1.9.4-brew-x86_64.tar.gz"
+    sha256 "9d4090279d2923a21b762413e90d0d94b9820eaf906aa5ab4d080d09563c3609"
   end
-  version "1.9.3"
+  version "1.9.4"
   depends_on "libstele"
   depends_on "libcorm"
 
